@@ -1,7 +1,33 @@
 {
   "source": "EASA",
-  "fetched_at": "2026-12-28T05:53:37.360460+00:00",
+  "fetched_at": "2026-12-28T16:12:02.853495+00:00",
   "czibs": [
+    {
+      "czib_number": "CZIB-2026-10",
+      "status": "Active",
+      "issue_date": "28/12/2026",
+      "revision_date": "",
+      "valid_until": "4/01/2027, unless reviewed earlier.",
+      "subject": "Airspace of Cuba",
+      "more_info_url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-10",
+      "affected_airspace": "All altitudes/flight levels in the airspace of FIR Habana (MUFH).",
+      "affected_countries": [
+        "Cuba"
+      ],
+      "description": "This CZIB is issued based on information currently available to EASA and the European Commission in order to share information which is considered necessary to ensure the safety of flights over zones of interest and indicate areas of high risk. On 28 December 2026, the United States conducted military strikes targeting land-based assets in Cuba. The presence and possible use of a wide range of weapons and air-defence systems, combined with unpredictable state responses and the potential activation of SAM systems, creates a high risk to civil flights operating at all altitudes and flight levels. Considering the US strikes and the overall high level of tensions, Cuba is likely to maintain elevated alert levels for its air force and air defence units nationwide, particularly in light of the potential for further ad hoc military actions. Consequently, the risk of miscalculation and/or misidentification is assessed as high within FIR Habana (MUFH). Given the deployment and potential use of military assets in the region, spillover risks exist in neighbouring airspace that air operators should take into account in their flight planning and routing decisions. EASA, the Commission and Member States, will continue to closely monitor the situation, with a view to assess whether there is an increase or decrease of the risk for EU aircraft operators due to the evolution of the threat and risk situation.",
+      "recommendations": "Air operators should: 1) Not operate within FIR Habana (MUFH) at all altitudes and flight levels; 2) Closely monitor airspace developments in the region and follow all available aeronautical publications concerning the region, including information shared through the European Information Sharing and Cooperation Platform on Conflict Zones, alongside available guidance or direction from their national authorities.",
+      "applies_to_operators": true,
+      "applicability_description": "Air operators: subject to the provisions of Commission Regulation (EU) 965/2012, planning to conduct operations in the affected airspace. third Country Operators authorised by EASA, when conducting operations under their TCO authorisation to, from and within the EU.",
+      "referenced_publications": [
+        {
+          "title": "Aeronautical Publications issued by Cuba, neighbouring countries, and by the State of Operator.",
+          "url": null
+        }
+      ],
+      "affected_FIRs": [
+        "MUFH FIR"
+      ]
+    },
     {
       "czib_number": "CZIB-2026-09-R2",
       "status": "Active",
